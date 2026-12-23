@@ -140,3 +140,10 @@ repo:
 
 ### Preflight
 `OPTIONS` requests return `204 No Content` with CORS headers — no controller needed.
+
+
+## Usage Notes
+All materials are shared for learning reference.
+Please respect copyright of original works.
+Open an issue if you find invalid content.
+⭐ Thanks for your support.
